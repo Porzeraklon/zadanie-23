@@ -1,7 +1,7 @@
 {
   "name": "zadanie-23",
   "version": "1.0.0",
-  "description": "![Vitest CI Suite](LINK_DO_WORKFLOW_BADGE_SVG) ![Node Version](LINK_DO_NODE_BADGE) ![Tested with Vitest](LINK_DO_VITEST_BADGE) ![Coverage](LINK_DO_COVERAGE_BADGE)",
+  "description": "Zorientowany obiektowo moduł JavaScript do zarządzania rezerwacjami sal konferencyjnych, zapobiegający nakładaniu się terminów oraz weryfikujący poprawność danych wejściowych.",
   "main": "index.js",
   "directories": {
     "test": "tests"

@@ -1,9 +1,9 @@
 # System Rezerwacji Sal Konferencyjnych (Room Booking System)
 
-![Vitest CI Suite](LINK_DO_WORKFLOW_BADGE_SVG)
-![Node Version](LINK_DO_NODE_BADGE)
-![Tested with Vitest](LINK_DO_VITEST_BADGE)
-![Coverage](LINK_DO_COVERAGE_BADGE)
+[![Vitest CI Suite](https://github.com/Porzeraklon/zadanie-23/actions/workflows/test.yml/badge.svg)](https://github.com/Porzeraklon/zadanie-23/actions/workflows/test.yml)
+![Node Version](https://img.shields.io/badge/node-22-339933?logo=node.js&logoColor=white)
+![Tested with Vitest](https://img.shields.io/badge/tested_with-vitest-6E9F18?logo=vitest&logoColor=white)
+![Coverage](https://img.shields.io/badge/coverage-87.5%25-green)
 
 Zorientowany obiektowo moduł JavaScript do zarządzania rezerwacjami sal konferencyjnych, zapobiegający nakładaniu się terminów oraz weryfikujący poprawność danych wejściowych. Projekt służy jako wzorzec wykorzystania frameworka Vitest oraz automatyzacji Continuous Integration (CI).
 
