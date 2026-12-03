@@ -16,6 +16,6 @@ Do uruchomienia projektu wymagana jest obecność środowiska Node.js w wersji 2
 ### Krok 1: Klonowanie repozytorium i instalacja zależności
 
 ```bash
-git clone NAZWA_REPOZYTORIUM_GIT
+git clone https://github.com/Porzeraklon/zadanie-23.git
 cd room-booking-system
 npm install
